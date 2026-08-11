@@ -1,20 +1,23 @@
 import NavBar from "./Components/NavBar";
 import Hero from "./Components/Hero";
-import {useState} from "react";
+import { useState } from "react";
+import { useEffect } from "react";
 import "./App.css";
-function App(){
+import StoreStatus from "./Components/StoreStatus";
+function App() {
   const [darkMode, setDarkMode] = useState(false);
 
-  return(
+  return (
     <>
       <div className={darkMode ? "dark-mode" : "light-mode"}>
-        <NavBar darkMode={darkMode} setDarkMode={setDarkMode}/>
+        <NavBar darkMode={darkMode} setDarkMode={setDarkMode} />
         <br></br>
-        <Hero darkMode={darkMode} setDarkMode={setDarkMode}/>
-  
+        <Hero darkMode={darkMode} setDarkMode={setDarkMode} />
+        <br></br>
+        <StoreStatus darkMode={darkMode} setDarkMode={setDarkMode} />
       </div>
     </>
   );
-};
+}
 
-export default App
+export default App;

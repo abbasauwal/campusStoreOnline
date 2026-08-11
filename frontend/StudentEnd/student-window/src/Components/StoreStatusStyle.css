@@ -1,0 +1,75 @@
+.Heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.left h3,
+.left .last-update{
+    margin: 0;
+}
+.last-update{
+    font-size: 0.95rem;
+    color: #666;
+}
+.history a{
+    white-space: nowrap;
+}
+.icon{
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    background-color: green;
+
+
+}
+.box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    border: 2px solid;
+    border-color: gray;
+
+    width: 25%;
+    padding: 5px;
+
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    margin-left: 0px;
+
+
+}
+.Boxes{
+    display: flex;
+    width: 100%;
+    margin-top: 10px;
+    gap: 10px;
+
+}
+h3{
+    color: green;
+    margin-top: 0px;
+}
+a{
+    text-decoration: none;
+    color: green;
+
+}
+.dark-mode a{
+    color: lightgreen;
+}
+.dark-mode h3{
+    color: lightgreen;
+}
+.dark-mode .icon{
+    background-color: lightgreen;
+}
