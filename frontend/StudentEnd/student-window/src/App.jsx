@@ -1,5 +1,7 @@
 import NavBar from "./Components/NavBar";
+import Hero from "./Components/Hero";
 import {useState} from "react";
+import "./App.css";
 function App(){
   const [darkMode, setDarkMode] = useState(false);
 
@@ -7,6 +9,8 @@ function App(){
     <>
       <div className={darkMode ? "dark-mode" : "light-mode"}>
         <NavBar darkMode={darkMode} setDarkMode={setDarkMode}/>
+        <br></br>
+        <Hero darkMode={darkMode} setDarkMode={setDarkMode}/>
   
       </div>
     </>

@@ -1,23 +1,25 @@
 import AUNLogo from "../assets/AUN logo.png";
 import "./NavBarStyle.css";
 
-import {useState} from "react";
+import { useState } from "react";
 
-const NavBar=()=>{
-    return(
-        <>
-        <div className="navbar">
-            <img src={AUNLogo} alt="AUN Logo" className="logo"></img>
-            <ul className="NavText">
-                <li>Home</li>
-                <li>Products</li>
-                <li>About</li>
-                <li>Contact</li>
-            </ul>
-            <button>Toggle Darkmode</button>
-        </div>
-        </>
-    );
+const NavBar = ({ darkMode, setDarkMode }) => {
+  return (
+    <>
+      <div className="navbar">
+        <img src={AUNLogo} alt="AUN Logo" className="logo"></img>
+        <ul className="NavText">
+          <li>Home</li>
+          <li>Products</li>
+          <li>About</li>
+          <li>Contact</li>
+        </ul>
+        <button onClick={() => setDarkMode(!darkMode)}>
+          {darkMode ? "☀️" : "🌙"}
+        </button>
+      </div>
+    </>
+  );
 };
 
-export default NavBar
+export default NavBar;

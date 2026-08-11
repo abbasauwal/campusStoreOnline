@@ -1,0 +1,116 @@
+
+
+.everything{
+    background-color: rgb(241, 241, 241);
+    display: flex;
+    justify-content: space-between;
+    height: 400px;
+    padding-left: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow:  0px 4px 4px rgba(0, 0, 0, 0.25);
+
+}
+
+
+.leftside{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 100%;
+}
+.rightside{
+    width: 40%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 5/4;
+}
+.welcome{
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: green;
+}
+h1{
+    font-family: 'Poppins', sans-serif;
+    font-size: 70px;
+    font-weight: bold;
+    color: black;
+    margin-top: 0px;
+}
+.online{
+    color: green;
+    margin-top:-35px;
+    margin-bottom: 30px
+}
+.Ptop{
+    margin-top: -10px;
+}
+p{
+    margin-top: 0px;
+    font-family: 'Poppins', sans-serif;
+    color: grey;
+}
+input{
+    border: none;
+    background-color: rgb(241, 241, 241);
+    outline: none;
+    
+
+    width: 100%; 
+}
+input::placeholder{
+    padding-left: 10px;
+}
+.searchbtn{
+    background-color: green;
+    color: white;
+    width: 10%;
+    margin-right: 0px;
+    border-radius: initial;
+}
+.searchBox{
+    display: flex;
+    box-shadow:  0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    overflow: hidden;
+    border: none;
+    width: 70%;
+    overflow: hidden;
+    height: 40px;
+}
+
+.dark-mode .everything{
+    background-color: #1e1e1e;
+    /* box-shadow:  0px 4px 4px rgba(255, 255, 255, 0.25); */
+}
+.dark-mode h1{
+    color: white;
+    transition: 0.3s
+}
+.dark-mode .online{
+    color: lightgreen;
+        transition: 0.3s
+
+}
+.dark-mode .welcome{
+    color: lightgreen;
+        transition: 0.3s
+
+}
+.dark-mode p{
+    color: lightgray;
+        transition: 0.3s
+
+}
+.dark-mode .searchbtn{
+    background-color: lightgreen;
+    color: black;
+    transition: 0.3s
+    box-shadow: 0px 4px 4px rgba(255, 255, 255, 0.25);
+
+}
+.dark-mode input{
+    background-color: white;
+    color: black;
+}
