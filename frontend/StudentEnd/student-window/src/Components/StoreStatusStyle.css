@@ -5,6 +5,10 @@
     gap: 16px;
     flex-wrap: wrap;
 }
+.all{
+    padding-left: 10px;
+
+}
 .left{
     display: flex;
     align-items: center;
@@ -13,6 +17,8 @@
 .left h3,
 .left .last-update{
     margin: 0;
+    font-family: 'Poppins', sans-serif;
+
 }
 .last-update{
     font-size: 0.95rem;
@@ -20,6 +26,8 @@
 }
 .history a{
     white-space: nowrap;
+    font-family: 'Poppins', sans-serif;
+
 }
 .icon{
     height: 50px;
@@ -37,22 +45,30 @@
     border: 2px solid;
     border-color: gray;
 
-    width: 25%;
+    width: 23%;
     padding: 5px;
+    transition: 0.3s;
 
+}
+.box:hover{
+    transform: scale(1.05);
 }
 .text{
     display: flex;
     flex-direction: column;
     margin-left: 0px;
+    font-family: 'Poppins', sans-serif;
+
 
 
 }
 .Boxes{
     display: flex;
     width: 100%;
+    justify-content: center;
     margin-top: 10px;
     gap: 10px;
+
 
 }
 h3{
@@ -62,7 +78,11 @@ h3{
 a{
     text-decoration: none;
     color: green;
+    transition: 0.3s;
 
+}
+a:hover{
+    text-decoration: underline;
 }
 .dark-mode a{
     color: lightgreen;

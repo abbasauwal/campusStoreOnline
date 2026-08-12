@@ -68,6 +68,11 @@ input::placeholder{
     width: 10%;
     margin-right: 0px;
     border-radius: initial;
+    transition: 0.3s;
+}
+.searchbtn:hover{
+    background-color: lightgreen;
+    color: black;
 }
 .searchBox{
     display: flex;

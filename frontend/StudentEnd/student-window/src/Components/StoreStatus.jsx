@@ -21,49 +21,51 @@ const StoreStatus = ({ darkMode, setDarkMode }) => {
 
   return (
     <>
-      <div className="Heading">
-        <div className="left">
-            <h3>Store Status</h3>
-            {lastUpdate && (
-              <p className="last-update">
-                🔃 last updated {new Date(lastUpdate).toLocaleString()}
-              </p>
-            )}
-        </div>
-        <div className="history">
-            <a href="#">View status history ➡️</a>
-        </div>
-      </div>
-      <div className="Boxes">
-          <div className="box">
-            <div className="icon"></div>
-            <div className="text">
-                <h4>Store</h4>
-                <h3>Open</h3>
-                <p>Closing 3PM</p>
+      <div className="all">
+          <div className="Heading">
+            <div className="left">
+                <h3>Store Status</h3>
+                {lastUpdate && (
+                  <p className="last-update">
+                    🔃 last updated {new Date(lastUpdate).toLocaleString()}
+                  </p>
+                )}
+            </div>
+            <div className="history">
+                <a href="#">View status history ➡️</a>
             </div>
           </div>
-          <div className="box">
-            <div className="icon"></div>
-            <div className="text">
-                <h4>Crowd-Level</h4>
-                <h3>Moderate</h3>
-                <p>Not too busy</p>
-            </div>
-          </div>
-          <div className="box">
-            <div className="icon"></div>
-            <div className="text">
-                <h4>Power</h4>
-                <h3>Available</h3>
-            </div>
-          </div>
-          <div className="box">
-            <div className="icon"></div>
-            <div className="text">
-                <h4>Network</h4>
-                <h3>Good</h3>
-            </div>
+          <div className="Boxes">
+              <div className="box">
+                <div className="icon"></div>
+                <div className="text">
+                    <h4>Store</h4>
+                    <h3>Open</h3>
+                    <p>Closing 3PM</p>
+                </div>
+              </div>
+              <div className="box">
+                <div className="icon"></div>
+                <div className="text">
+                    <h4>Crowd-Level</h4>
+                    <h3>Moderate</h3>
+                    <p>Not too busy</p>
+                </div>
+              </div>
+              <div className="box">
+                <div className="icon"></div>
+                <div className="text">
+                    <h4>Power</h4>
+                    <h3>Available</h3>
+                </div>
+              </div>
+              <div className="box">
+                <div className="icon"></div>
+                <div className="text">
+                    <h4>Network</h4>
+                    <h3>Good</h3>
+                </div>
+              </div>
           </div>
       </div>
     </>
