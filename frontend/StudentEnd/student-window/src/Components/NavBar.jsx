@@ -2,6 +2,7 @@ import AUNLogo from "../assets/AUN logo.png";
 import "./NavBarStyle.css";
 
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 const NavBar = ({ darkMode, setDarkMode }) => {
   return (
@@ -9,8 +10,12 @@ const NavBar = ({ darkMode, setDarkMode }) => {
       <div className="navbar">
         <img src={AUNLogo} alt="AUN Logo" className="logo"></img>
         <ul className="NavText">
-          <li>Home</li>
-          <li>Products</li>
+          <li>
+            <Link to="/">Home</Link>
+          </li>
+          <li>
+            <Link to="/products">Products</Link>
+          </li>
           <li>About</li>
           <li>Contact</li>
         </ul>

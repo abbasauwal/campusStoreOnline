@@ -1,0 +1,28 @@
+h1{
+    font-size: 30px;
+}
+.everything{
+    display: initial;
+}
+.productBoxes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+}
+.searchInput{
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.searchButton{
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.submitForm{
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+}
